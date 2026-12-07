@@ -1,0 +1,151 @@
+photo,dealer_cards,player_cards,angle,distance,lighting,layout,tags_to_set
+001,7S,5S 10S JH,about 30 deg tilt,close,bright even,separated,
+002,2S,5C 5D KD,about 50 deg tilt,close,bright even,separated,steep
+003,9C,7D 9H QC,overhead,far,bright even,separated,far
+004,KH 6C,KS JC 2D,about 30 deg tilt,medium,bright even,separated,
+005,5H,8C 4S AH 9S,about 30 deg tilt,medium,bright even,separated,
+006,QH,AC JD 6S 4C,about 30 deg tilt,medium,bright even,separated,
+007,AS,4D AD,overhead,close,bright even,separated,
+008,3H 3C,KC 6H,overhead,close,dim room,separated,dim
+009,2C,2H 8D,overhead,medium,bright even,separated,
+010,4H,7C 7H,overhead,medium,side lamp (shadows),separated,shadow
+011,6D 10D,8H 3D QD,overhead,close,bright even,separated,
+012,JS 9D,10C 3S,overhead,close,bright even,separated,
+013,10H 8S,7D 5S,about 30 deg tilt,medium,bright even,separated,
+014,3S,4C 7S KS,overhead,medium,bright even,separated,
+015,8H 8D,9C JC QC,about 30 deg tilt,close,overhead lamp (glare),separated,glare
+016,10S,2D 8S,about 30 deg tilt,medium,bright even,separated,
+017,KH,4H 2C,overhead,close,bright even,separated,
+018,QH,KC 5H,about 30 deg tilt,close,bright even,"overlapping, corners visible",overlap
+019,JS,9D QS,about 50 deg tilt,medium,bright even,separated,steep
+020,AH 10C,AD 10D 4S 6D,overhead,close,bright even,separated,
+021,5C,KD QD,overhead,close,bright even,separated,
+022,AS,8C 9H 6S 9S,overhead,far,bright even,separated,far
+023,2S 4D,3H 3C,overhead,medium,dim room,separated,dim
+024,7C,JH 5D 3D 2H,overhead,medium,bright even,separated,
+025,JD 7H,6C AC,about 30 deg tilt,medium,bright even,separated,
+026,6H,2D 9H 7S,about 30 deg tilt,close,bright even,separated,
+027,2H,9C 8H 4S,about 30 deg tilt,close,bright even,separated,
+028,10S 8D,9D JH 7C,about 30 deg tilt,medium,bright even,separated,
+029,6S,3C KS KD,overhead,medium,side lamp (shadows),separated,shadow
+030,QD KC,5S 2S,about 30 deg tilt,close,overhead lamp (glare),separated,glare
+031,10C,4C KH,about 30 deg tilt,medium,bright even,separated,
+032,AH,6H 3D 7D,about 30 deg tilt,medium,bright even,separated,
+033,AD,7H QC 4D,overhead,medium,bright even,"overlapping, corners visible",overlap
+034,8C,QH 6D,about 30 deg tilt,close,bright even,separated,
+035,10H JC,10D 6C,about 50 deg tilt,medium,bright even,separated,steep
+036,5H,JD AS,overhead,close,bright even,separated,
+037,5C,3H AC 5D JS,overhead,close,bright even,separated,
+038,QS 2C,3S 9S 8S,about 30 deg tilt,close,bright even,separated,
+039,4H,2D 5D,about 30 deg tilt,far,bright even,separated,far
+040,3C,6D 3H,overhead,medium,dim room,separated,dim
+041,JD 2H,4D 8H,about 30 deg tilt,close,bright even,separated,
+042,9C,3D 5S,about 30 deg tilt,close,bright even,separated,
+043,4C,2S 6C 8D,overhead,medium,bright even,separated,
+044,AC,10C 8S,overhead,medium,side lamp (shadows),separated,shadow
+045,QC KD,7H 2C 9H 7S,about 30 deg tilt,medium,bright even,separated,
+046,9D,KH 10D 7D,about 30 deg tilt,medium,bright even,separated,
+047,8C KS,JH AD 5H,about 30 deg tilt,close,overhead lamp (glare),separated,glare
+048,4S,10S 4H 5C,about 30 deg tilt,medium,bright even,separated,
+049,QS,3S QH 9S,overhead,close,bright even,"overlapping, corners visible",overlap
+050,AH,JC 6H,about 50 deg tilt,close,bright even,separated,steep
+051,6S,KC AS JS,overhead,medium,bright even,separated,
+052,7C,QH 8S 5C JS,overhead,far,bright even,separated,far
+053,QS,AH QD 8H,overhead,medium,bright even,separated,
+054,JD 3S,5D 8C 3D,overhead,close,bright even,separated,
+055,10D,6H AS 2C,overhead,close,dim room,separated,dim
+056,KH,2S 9C QC,overhead,close,bright even,separated,
+057,4D,JC 8D 10S,about 30 deg tilt,medium,bright even,separated,
+058,4H,4C 10C 6D 7S,overhead,medium,bright even,separated,
+059,9D JH,6S AD AC KC,about 30 deg tilt,medium,side lamp (shadows),separated,shadow
+060,KD,10H 9H 7C,overhead,medium,overhead lamp (glare),separated,glare
+061,KS,2D 3H 6C,overhead,close,bright even,"overlapping, corners visible",overlap
+062,5S,3C 5H,about 50 deg tilt,medium,bright even,separated,steep
+063,7D 4S,2H 7H 9S,about 30 deg tilt,close,bright even,separated,
+064,10H,6D KC,overhead,close,bright even,separated,
+065,8D 2D,10S KS 6C AH,about 30 deg tilt,close,bright even,separated,
+066,JS 9S,8C 6H,overhead,close,bright even,separated,
+067,7C 5S,4S 9C 3H JC,about 30 deg tilt,far,bright even,separated,far
+068,KH,JH QH 8S,about 30 deg tilt,close,dim room,separated,dim
+069,QD 5D,10D QS 2C,about 30 deg tilt,close,side lamp (shadows),separated,shadow
+070,2H,9D 7H,about 30 deg tilt,medium,bright even,separated,
+071,3S,4D 3C 5H,overhead,close,bright even,separated,
+072,QC,6S 4H 2S,overhead,medium,bright even,separated,
+073,5C,8H AC,overhead,medium,bright even,separated,
+074,3D,4C 10C KD,about 30 deg tilt,close,overhead lamp (glare),separated,glare
+075,9H,AS JD 7S,overhead,medium,bright even,"overlapping, corners visible",overlap
+076,AD 7D,4H 10S QH,about 30 deg tilt,close,bright even,separated,
+077,3S,7S JS KC,about 30 deg tilt,medium,bright even,separated,
+078,10H,2H 7D,about 50 deg tilt,close,bright even,separated,steep
+079,6H,7H AD 4S 9S,about 30 deg tilt,far,bright even,separated,far
+080,AS,8D 5D KS,overhead,medium,dim room,separated,dim
+081,5H,10D JD,about 30 deg tilt,close,bright even,separated,
+082,9D,3H 2D,about 30 deg tilt,medium,bright even,separated,
+083,QS QC,AH 6S,overhead,close,side lamp (shadows),separated,shadow
+084,2C 3D,10C 7C,about 30 deg tilt,medium,bright even,separated,
+085,QD,8C 3C 5C 6D,overhead,close,bright even,separated,
+086,9H,JH 4C,overhead,medium,bright even,separated,
+087,6C,2S 8H KH 9C,overhead,close,overhead lamp (glare),separated,glare
+088,5S,AC KD 8S 4D,about 30 deg tilt,close,bright even,separated,
+089,3D AH,8C 9S,about 30 deg tilt,close,bright even,separated,
+090,2H 10H,KS 7H 7C,about 30 deg tilt,medium,bright even,"overlapping, corners visible",overlap
+091,6S,JC AD AS,overhead,medium,bright even,separated,
+092,3S,7D JS 9D 6C,overhead,medium,bright even,separated,
+093,6H,5C 3C,about 50 deg tilt,medium,bright even,separated,steep
+094,5H,JH QC,about 30 deg tilt,medium,bright even,separated,
+095,2S,5S 4S,overhead,far,bright even,separated,far
+096,QD 10S,4C 10C,about 30 deg tilt,close,dim room,separated,dim
+097,2C,KC 8H,overhead,close,bright even,separated,
+098,5D,6D 2D,overhead,medium,bright even,separated,
+099,7S,4H 9C 4D,about 30 deg tilt,medium,bright even,separated,
+100,AC,QS 8D,about 30 deg tilt,close,side lamp (shadows),separated,shadow
+101,QH,KH 9H,overhead,close,overhead lamp (glare),separated,glare
+102,KD,JD 3H 10D,overhead,medium,bright even,separated,
+103,AS 6D,7H 8H,about 30 deg tilt,close,bright even,separated,
+104,4S,6C 6H 4D,overhead,close,bright even,separated,
+105,3D,QC QH JH,about 30 deg tilt,medium,bright even,separated,
+106,AC 8D,7C KS,about 30 deg tilt,medium,bright even,separated,
+107,JD 10S,2D 4C AD QD,overhead,close,bright even,"overlapping, corners visible",overlap
+108,8C,5S 9S,about 50 deg tilt,close,bright even,separated,steep
+109,JC,10D 5H KC,overhead,far,bright even,separated,far
+110,9C 9D,KD 3S 6S,overhead,close,dim room,separated,dim
+111,10H,JS AH 3C,overhead,close,bright even,separated,
+112,QS 3H,2C 2S,overhead,close,bright even,separated,
+113,7D 9H,8S 7S,overhead,close,bright even,separated,
+114,10C,KH 2H,about 30 deg tilt,medium,bright even,separated,
+115,4H,5D 5C,overhead,medium,bright even,separated,
+116,KH,6S 3D,about 30 deg tilt,close,bright even,separated,
+117,4C 3S,8C 9S 9H QS,about 30 deg tilt,close,bright even,separated,
+118,QD QC,3H 3C 10C,about 30 deg tilt,close,side lamp (shadows),separated,shadow
+119,AS,AD 2D 5C 2S,overhead,close,bright even,separated,
+120,10H 6H,5D JD 4S,about 30 deg tilt,close,bright even,separated,
+121,2C,7H 5S,overhead,medium,overhead lamp (glare),separated,glare
+122,10S 7D,6D KC,about 30 deg tilt,close,bright even,"overlapping, corners visible",overlap
+123,JH,KS KD,overhead,medium,bright even,separated,
+124,4H,7C AC 8H 7S,about 50 deg tilt,close,bright even,separated,steep
+125,5H 9C,JS 9D 8D,overhead,far,bright even,separated,far
+126,8S,10D 6C QH 4D,about 30 deg tilt,medium,bright even,separated,
+127,AH,9D 10D JH 8D,overhead,close,bright even,separated,
+128,3S 3C,10S 6S 7C,overhead,medium,dim room,separated,dim
+129,7H,9H JS 7S,overhead,close,bright even,separated,
+130,4H,2C 10H,about 30 deg tilt,medium,bright even,separated,
+131,3H,6H QC KH 8S,about 30 deg tilt,medium,side lamp (shadows),separated,shadow
+132,4C JC,4D 2H,overhead,close,overhead lamp (glare),separated,glare
+133,4S,7D KD,about 30 deg tilt,close,bright even,"overlapping, corners visible",overlap
+134,AS AC,QH 9S,about 30 deg tilt,medium,bright even,separated,
+135,8C JD,6D KC,about 50 deg tilt,medium,bright even,separated,steep
+136,QD 5H,6C 2D 5D,about 30 deg tilt,medium,bright even,separated,
+137,AD,AH KS,about 30 deg tilt,far,bright even,separated,far
+138,5S,3D 10C,about 30 deg tilt,close,bright even,separated,
+139,5C 2S,QS 8H 9C,overhead,medium,dim room,separated,dim
+140,5D,10D 9D 6C KS,about 30 deg tilt,medium,bright even,separated,
+141,8S 4H,2C AS KD,about 30 deg tilt,medium,side lamp (shadows),separated,shadow
+142,10H KH,7C 10S,overhead,close,bright even,separated,
+143,10C JH,QS QC AH 3C,about 30 deg tilt,close,bright even,separated,
+144,9S 5C,8D 5S JC JD,about 30 deg tilt,close,overhead lamp (glare),separated,glare
+145,KC,4C 3D,overhead,medium,bright even,separated,
+146,2H,7H 7S 8C,about 30 deg tilt,close,bright even,"overlapping, corners visible",overlap
+147,8H 4S,9C 3H 6D,about 30 deg tilt,medium,bright even,separated,
+148,QH,3S 7D,overhead,medium,bright even,separated,
+149,9H 2S,5H 6S 2D AD,overhead,close,bright even,separated,
+150,4D JS,QD 6H AC,overhead,close,bright even,separated,

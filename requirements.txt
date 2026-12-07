@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python>=4.5
+matplotlib>=3.5
+pillow>=9.0        # only for tools/make_synthetic.py
+pytest>=7.0
+torch>=2.0         # optional: only for the CNN
